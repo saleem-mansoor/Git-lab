@@ -1,0 +1,36 @@
+
+$ git add lab/demo.txt
+
+$ git commit -m Incorrect\ change\ for\ revert\ demo
+[main c2b34d2] Incorrect change for revert demo
+ 1 file changed, 1 insertion(+)
+
+$ git show HEAD
+commit c2b34d2518c9e24c6d3d7194ac376d8750c28af0
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:14:07 2026 +0000
+
+    Incorrect change for revert demo
+
+diff --git a/lab/demo.txt b/lab/demo.txt
+index 8430408..a2e2098 100644
+--- a/lab/demo.txt
++++ b/lab/demo.txt
+@@ -1 +1,2 @@
+ Initial content
++Incorrect change
+
+$ git revert --no-edit HEAD
+[main a854fd9] Revert "Incorrect change for revert demo"
+ Date: Fri Dec 18 11:14:07 2026 +0000
+ 1 file changed, 1 deletion(-)
+
+$ git log --oneline -5
+a854fd9 Revert "Incorrect change for revert demo"
+c2b34d2 Incorrect change for revert demo
+bc7f245 Cherry-pick demonstration
+d9f0dfc Commit from cloned repository
+f516476 Merge pull request #1 from saleem-mansoor/pull-request-1797592416
+
+$ cat lab/demo.txt
+Initial content

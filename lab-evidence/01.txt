@@ -1,0 +1,36 @@
+
+$ git init
+Reinitialized existing Git repository in /workspaces/Git-lab/.git/
+
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+$ git add lab
+
+$ git commit -m Initial\ lab\ files
+[main d4090fb] Initial lab files
+ 2 files changed, 2 insertions(+)
+ create mode 100644 lab/conflict.txt
+ create mode 100644 lab/demo.txt
+
+$ cat .gitignore
+
+*.labtmp
+
+$ git status --ignored --short
+?? .gitignore
+!! test.labtmp
+
+$ git add .gitignore
+
+$ git commit -m Add\ gitignore
+[main 3f6d784] Add gitignore
+ 1 file changed, 2 insertions(+)
+ create mode 100644 .gitignore
+
+$ git push origin main
+To https://github.com/saleem-mansoor/Git-lab
+   a575759..3f6d784  main -> main

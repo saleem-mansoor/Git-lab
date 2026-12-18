@@ -1,0 +1,31 @@
+
+$ git shortlog -sn --all
+    10	saleem-mansoor
+     2	saleem.mansoor
+
+$ git log --author=saleem-mansoor --oneline
+bc7f245 Cherry-pick demonstration
+d9f0dfc Commit from cloned repository
+7585f25 Add pull request example
+62ac45a Feature modification
+03bc703 Main modification
+76e8ab0 Merge branch 'feature-1797592416'
+635e425 Add feature
+3f6d784 Add gitignore
+d4090fb Initial lab files
+
+$ git blame lab/demo.txt
+d4090fb (saleem-mansoor 2026-12-18 11:13:36 +0000 1) Initial content
+
+$ git log --format=%an
+saleem-mansoor
+saleem-mansoor
+saleem.mansoor
+saleem-mansoor
+saleem-mansoor
+saleem-mansoor
+saleem-mansoor
+saleem-mansoor
+saleem-mansoor
+saleem-mansoor
+saleem.mansoor

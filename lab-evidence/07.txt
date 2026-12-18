@@ -1,0 +1,29 @@
+
+$ git log -1
+commit d9f0dfcae3b00bd7f3a3cabf014158b56f72e7e5
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:14:01 2026 +0000
+
+    Commit from cloned repository
+
+$ git tag -a v1.0 -m Version\ 1.0
+
+$ git tag
+v1.0
+
+$ git show v1.0 --no-patch
+tag v1.0
+Tagger: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:14:04 2026 +0000
+
+Version 1.0
+
+commit d9f0dfcae3b00bd7f3a3cabf014158b56f72e7e5
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:14:01 2026 +0000
+
+    Commit from cloned repository
+
+$ git push origin v1.0
+To https://github.com/saleem-mansoor/Git-lab
+ * [new tag]         v1.0 -> v1.0

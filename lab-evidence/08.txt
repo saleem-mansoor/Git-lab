@@ -1,0 +1,122 @@
+
+$ git log
+commit d9f0dfcae3b00bd7f3a3cabf014158b56f72e7e5
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:14:01 2026 +0000
+
+    Commit from cloned repository
+
+commit f5164763df4142846bb7bd2e0c3211d09cca62d1
+Merge: 62ac45a 7585f25
+Author: saleem.mansoor <mansoorvod@gmail.com>
+Date:   Fri Dec 18 16:43:54 2026 +0530
+
+    Merge pull request #1 from saleem-mansoor/pull-request-1797592416
+    
+    Git Lab Experiment 5
+
+commit 7585f25e46c0116046ff3ce6372ecc1c992dc443
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:46 2026 +0000
+
+    Add pull request example
+
+commit 62ac45a413e87bd44bd906e12d09e33e63206df2
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:39 2026 +0000
+
+    Feature modification
+
+commit 03bc70392a7092e75d325c6f139b21c5598f45db
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:40 2026 +0000
+
+    Main modification
+
+commit 76e8ab0c1e7ae2698c2bc64216279ab8f05c8584
+Merge: 3f6d784 635e425
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:39 2026 +0000
+
+    Merge branch 'feature-1797592416'
+
+commit 635e425a327830374c0743051807d5645da2090f
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:39 2026 +0000
+
+    Add feature
+
+commit 3f6d7840efed6d136500a981c020dc99b7bcada3
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:36 2026 +0000
+
+    Add gitignore
+
+commit d4090fbb5e4dfc1ae5835afd8db33d8e55395667
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:36 2026 +0000
+
+    Initial lab files
+
+commit a5757595740a5989946e68e656fe94b579bb95fc
+Author: saleem.mansoor <mansoorvod@gmail.com>
+Date:   Fri Dec 18 16:18:53 2026 +0530
+
+    Initial commit
+
+$ git log -5
+commit d9f0dfcae3b00bd7f3a3cabf014158b56f72e7e5
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:14:01 2026 +0000
+
+    Commit from cloned repository
+
+commit f5164763df4142846bb7bd2e0c3211d09cca62d1
+Merge: 62ac45a 7585f25
+Author: saleem.mansoor <mansoorvod@gmail.com>
+Date:   Fri Dec 18 16:43:54 2026 +0530
+
+    Merge pull request #1 from saleem-mansoor/pull-request-1797592416
+    
+    Git Lab Experiment 5
+
+commit 7585f25e46c0116046ff3ce6372ecc1c992dc443
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:46 2026 +0000
+
+    Add pull request example
+
+commit 62ac45a413e87bd44bd906e12d09e33e63206df2
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:39 2026 +0000
+
+    Feature modification
+
+commit 03bc70392a7092e75d325c6f139b21c5598f45db
+Author: saleem-mansoor <325497086+saleem-mansoor@users.noreply.github.com>
+Date:   Fri Dec 18 11:13:40 2026 +0000
+
+    Main modification
+
+$ git log --oneline -5
+d9f0dfc Commit from cloned repository
+f516476 Merge pull request #1 from saleem-mansoor/pull-request-1797592416
+7585f25 Add pull request example
+62ac45a Feature modification
+03bc703 Main modification
+
+$ git log --graph --oneline
+* d9f0dfc Commit from cloned repository
+*   f516476 Merge pull request #1 from saleem-mansoor/pull-request-1797592416
+|\  
+| * 7585f25 Add pull request example
+|/  
+* 62ac45a Feature modification
+* 03bc703 Main modification
+*   76e8ab0 Merge branch 'feature-1797592416'
+|\  
+| * 635e425 Add feature
+|/  
+* 3f6d784 Add gitignore
+* d4090fb Initial lab files
+* a575759 Initial commit

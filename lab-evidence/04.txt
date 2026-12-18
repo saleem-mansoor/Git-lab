@@ -1,0 +1,72 @@
+
+$ git switch -c rebase-1797592416
+Switched to a new branch 'rebase-1797592416'
+
+$ git add lab/conflict.txt
+
+$ git commit -m Feature\ modification
+[rebase-1797592416 8b4edd0] Feature modification
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+$ git switch main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+$ git add lab/conflict.txt
+
+$ git commit -m Main\ modification
+[main 03bc703] Main modification
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+$ git push origin main
+To https://github.com/saleem-mansoor/Git-lab
+   3f6d784..03bc703  main -> main
+
+$ git switch rebase-1797592416
+Switched to branch 'rebase-1797592416'
+
+$ git fetch origin
+
+$ git rebase origin/main
+Rebasing (1/1)Auto-merging lab/conflict.txt
+CONFLICT (content): Merge conflict in lab/conflict.txt
+error: could not apply 8b4edd0... Feature modification
+hint: Resolve all conflicts manually, mark them as resolved with
+hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+hint: You can instead skip this commit: run "git rebase --skip".
+hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+hint: Disable this message with "git config set advice.mergeConflict false"
+Could not apply 8b4edd0... # Feature modification
+
+$ git add lab/conflict.txt
+
+$ git rebase --continue
+[detached HEAD 62ac45a] Feature modification
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Successfully rebased and updated refs/heads/rebase-1797592416.
+
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+$ git merge --ff-only rebase-1797592416
+Updating 03bc703..62ac45a
+Fast-forward
+ lab/conflict.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+$ git push origin main
+To https://github.com/saleem-mansoor/Git-lab
+   03bc703..62ac45a  main -> main
+
+$ git log --oneline --graph --all
+* 62ac45a Feature modification
+* 03bc703 Main modification
+*   76e8ab0 Merge branch 'feature-1797592416'
+|\  
+| * 635e425 Add feature
+|/  
+* 3f6d784 Add gitignore
+* d4090fb Initial lab files
+* a575759 Initial commit

@@ -1,0 +1,37 @@
+
+$ git diff
+diff --git a/lab/demo.txt b/lab/demo.txt
+index 8430408..38fe5c6 100644
+--- a/lab/demo.txt
++++ b/lab/demo.txt
+@@ -1 +1,2 @@
+ Initial content
++Test modification
+
+$ git stash push -m Temporary\ changes
+Saved working directory and index state On main: Temporary changes
+
+$ git stash list
+stash@{0}: On main: Temporary changes
+
+$ git stash pop
+On branch main
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   lab/demo.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+Dropped refs/stash@{0} (4dbca5e2605589d4e4eb6b31beac62f6641ce044)
+
+$ git restore lab/demo.txt
+
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean

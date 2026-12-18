@@ -1,0 +1,35 @@
+
+$ git clone https://github.com/saleem-mansoor/Git-lab.git /tmp/tmp.VWU56dKBxX/cloned
+Cloning into '/tmp/tmp.VWU56dKBxX/cloned'...
+
+$ git remote -v
+origin	https://github.com/saleem-mansoor/Git-lab.git (fetch)
+origin	https://github.com/saleem-mansoor/Git-lab.git (push)
+
+$ git add lab/clone.txt
+
+$ git commit -m Commit\ from\ cloned\ repository
+[main d9f0dfc] Commit from cloned repository
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab/clone.txt
+
+$ git push origin main
+To https://github.com/saleem-mansoor/Git-lab.git
+   f516476..d9f0dfc  main -> main
+/workspaces/Git-lab
+
+$ git pull --ff-only origin main
+From https://github.com/saleem-mansoor/Git-lab
+ * branch            main       -> FETCH_HEAD
+   f516476..d9f0dfc  main       -> origin/main
+Updating f516476..d9f0dfc
+Fast-forward
+ lab/clone.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab/clone.txt
+
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean

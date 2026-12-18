@@ -1,0 +1,32 @@
+
+$ git branch
+* main
+
+$ git switch -c feature-1797592416
+Switched to a new branch 'feature-1797592416'
+
+$ git add lab
+
+$ git commit -m Add\ feature
+[feature-1797592416 635e425] Add feature
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab/feature.txt
+
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+$ git merge --no-ff feature-1797592416
+Merge made by the 'ort' strategy.
+ lab/feature.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab/feature.txt
+
+$ git log --oneline --graph --all
+*   76e8ab0 Merge branch 'feature-1797592416'
+|\  
+| * 635e425 Add feature
+|/  
+* 3f6d784 Add gitignore
+* d4090fb Initial lab files
+* a575759 Initial commit

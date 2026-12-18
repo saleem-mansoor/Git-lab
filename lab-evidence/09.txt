@@ -1,0 +1,35 @@
+
+$ git switch -c cherry-1797592416
+Switched to a new branch 'cherry-1797592416'
+
+$ git add lab/cherry.txt
+
+$ git commit -m Cherry-pick\ demonstration
+[cherry-1797592416 d2898b2] Cherry-pick demonstration
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab/cherry.txt
+
+$ git log --oneline -3
+d2898b2 Cherry-pick demonstration
+d9f0dfc Commit from cloned repository
+f516476 Merge pull request #1 from saleem-mansoor/pull-request-1797592416
+
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+$ git cherry-pick d2898b2d3d992220bbec140dfd8af93fe279aaff
+[main bc7f245] Cherry-pick demonstration
+ Date: Fri Dec 18 11:14:06 2026 +0000
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab/cherry.txt
+
+$ git log --oneline -5
+bc7f245 Cherry-pick demonstration
+d9f0dfc Commit from cloned repository
+f516476 Merge pull request #1 from saleem-mansoor/pull-request-1797592416
+7585f25 Add pull request example
+62ac45a Feature modification
+
+$ cat lab/cherry.txt
+Cherry-pick example

@@ -1,0 +1,59 @@
+
+$ git remote -v
+origin	https://github.com/saleem-mansoor/Git-lab (fetch)
+origin	https://github.com/saleem-mansoor/Git-lab (push)
+
+$ git switch -c pull-request-1797592416
+Switched to a new branch 'pull-request-1797592416'
+
+$ git add lab/pr.txt
+
+$ git commit -m Add\ pull\ request\ example
+[pull-request-1797592416 7585f25] Add pull request example
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab/pr.txt
+
+$ git push -u origin pull-request-1797592416
+remote: 
+remote: Create a pull request for 'pull-request-1797592416' on GitHub by visiting:        
+remote:      https://github.com/saleem-mansoor/Git-lab/pull/new/pull-request-1797592416        
+remote: 
+To https://github.com/saleem-mansoor/Git-lab
+ * [new branch]      pull-request-1797592416 -> pull-request-1797592416
+branch 'pull-request-1797592416' set up to track 'origin/pull-request-1797592416'.
+
+$ gh pr create --base main --head pull-request-1797592416 --title Git\ Lab\ Experiment\ 5 --body Feature\ branch\ demonstration
+https://github.com/saleem-mansoor/Git-lab/pull/1
+
+$ gh pr merge pull-request-1797592416 --merge
+
+$ gh pr view pull-request-1797592416
+title:	Git Lab Experiment 5
+state:	MERGED
+author:	saleem-mansoor (saleem.mansoor)
+labels:	
+assignees:	
+reviewers:	
+projects:	
+milestone:	
+number:	1
+url:	https://github.com/saleem-mansoor/Git-lab/pull/1
+additions:	1
+deletions:	0
+auto-merge:	disabled
+--
+Feature branch demonstration
+
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+$ git pull --ff-only origin main
+From https://github.com/saleem-mansoor/Git-lab
+ * branch            main       -> FETCH_HEAD
+   62ac45a..f516476  main       -> origin/main
+Updating 62ac45a..f516476
+Fast-forward
+ lab/pr.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab/pr.txt
